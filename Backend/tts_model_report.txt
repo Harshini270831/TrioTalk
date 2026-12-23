@@ -1,0 +1,36 @@
+TTS MODEL TEST REPORT
+
+Successful: 20/23
+
+SUCCESSFUL LANGUAGES:
+English
+Tamil
+Hindi
+Telugu
+Malayalam
+Kannada
+Bengali
+Marathi
+Urdu
+Gujarati
+Punjabi
+Spanish
+French
+German
+Portuguese
+Korean
+Arabic
+Russian
+Thai
+Vietnamese
+
+FAILED LANGUAGES:
+
+Italian: facebook/mms-tts-ita is not a local folder and is not a valid model identifier listed on 'https://huggingface.co/models'
+If this is a private repository, make sure to pass a token having permission to this repo either by logging in with `hf auth login` or by passing `token=<your_token>`
+
+Japanese: facebook/mms-tts-jpn is not a local folder and is not a valid model identifier listed on 'https://huggingface.co/models'
+If this is a private repository, make sure to pass a token having permission to this repo either by logging in with `hf auth login` or by passing `token=<your_token>`
+
+Chinese: facebook/mms-tts-cmn is not a local folder and is not a valid model identifier listed on 'https://huggingface.co/models'
+If this is a private repository, make sure to pass a token having permission to this repo either by logging in with `hf auth login` or by passing `token=<your_token>`

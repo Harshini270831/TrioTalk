@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" fill="none">
+  <defs>
+    <clipPath id="trioTalkGlobeClip"><circle cx="48" cy="48" r="28"/></clipPath>
+  </defs>
+  <path d="M7 40C17 17 32 9 48 9c19 0 33 12 41 30" stroke="#786DE2" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="7" cy="40" r="2.8" fill="#786DE2"/>
+  <circle cx="89" cy="39" r="2.8" fill="#786DE2"/>
+  <circle cx="48" cy="48" r="28" stroke="#786DE2" stroke-width="2.6"/>
+  <g clip-path="url(#trioTalkGlobeClip)" fill="none" stroke="#786DE2" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M48 20v56"/>
+    <path d="M48 20c-12 8-18 17-18 28s6 20 18 28"/>
+    <path d="M48 20c12 8 18 17 18 28s-6 20-18 28"/>
+    <path d="M21 37c14 6 40 6 54 0"/>
+    <path d="M20 48h56"/>
+    <path d="M21 59c14-6 40-6 54 0"/>
+  </g>
+  <path d="M89 56C79 79 64 87 48 87c-18 0-33-11-41-30" stroke="#786DE2" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="89" cy="56" r="2.8" fill="#786DE2"/>
+  <circle cx="7" cy="57" r="2.8" fill="#786DE2"/>
+</svg>
